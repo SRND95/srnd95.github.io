@@ -196,6 +196,6 @@ footer nav { display: flex; gap: 20px; justify-content: center; flex-wrap: wrap;
 	* { animation: none !important; }
 }
 
-a.badge { text-decoration: none; color: inherit; }
-.badge-live { box-shadow: 0 6px 0 rgba(0,0,0,0.2); transition: transform .15s; }
-.badge-live:hover { transform: translateY(-2px); }
+.play-badge { display: inline-flex; align-items: center; transition: transform .15s; }
+.play-badge img { height: 64px; width: auto; display: block; }
+.play-badge:hover { transform: translateY(-2px); }
