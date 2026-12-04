@@ -149,7 +149,7 @@ h2 .hl { background: linear-gradient(transparent 60%, #ffd25e 60%); padding: 0 6
 
 /* Call to action */
 .cta { text-align: center; background: linear-gradient(160deg, #ffc4dc 0%, #ffe3b8 50%, #c7e8ff 100%); }
-.cta img { width: 120px; border-radius: 28px; border: 5px solid var(--ink); box-shadow: 0 8px 0 rgba(0,0,0,0.15); animation: float 4s ease-in-out infinite; }
+.cta .wrap > img { width: 120px; border-radius: 28px; border: 5px solid var(--ink); box-shadow: 0 8px 0 rgba(0,0,0,0.15); animation: float 4s ease-in-out infinite; }
 .cta .badges { justify-content: center; margin-top: 22px; }
 
 /* Footer */
